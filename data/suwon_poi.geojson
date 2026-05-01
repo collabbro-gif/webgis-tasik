@@ -1,0 +1,137 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Ajou University Hospital",
+        "jenis": "healthcare"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0445, 37.2796]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "St. Mary's Hospital Suwon",
+        "jenis": "healthcare"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0090, 37.2635]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Suwon Health Center",
+        "jenis": "healthcare"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0120, 37.2700]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Samsung Medical Clinic",
+        "jenis": "healthcare"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0300, 37.2660]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Hwaseong Haenggung Palace",
+        "jenis": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0131, 37.2843]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Suwon City Hall",
+        "jenis": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0286, 37.2636]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Suwon Station",
+        "jenis": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0076, 37.2660]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Gwanggyo Lake Park",
+        "jenis": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0555, 37.2920]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Suwon Public Library",
+        "jenis": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0195, 37.2750]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Yeongtong Community Center",
+        "jenis": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0590, 37.2530]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Suwon World Cup Stadium",
+        "jenis": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0720, 37.2840]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Bundang Seoul National University Hospital (Suwon Branch)",
+        "jenis": "healthcare"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0560, 37.2590]
+      }
+    }
+  ]
+}
